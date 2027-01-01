@@ -1,0 +1,5 @@
+build/
+build.log
+sdkconfig
+sdkconfig.old
+.DS_Store
